@@ -11,6 +11,11 @@ These have been reproduced verbatim, except for occasional (indicated) redaction
 
 ## What patients say about Dr. Shoval
 
+> he reports pt had a very good response to botox, arms and legs are
+  more flexible, he is moving arms and legs. Dad also expresses
+  sincere gratitude to Dr Shoval, whom he considers as another father
+  to his son
+
 > I really appreciate all the time and work you guys have put into my
   daughter. I will forever be grateful.
 
