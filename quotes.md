@@ -11,6 +11,23 @@ These have been reproduced verbatim, except for occasional (indicated) redaction
 
 ## What patients say about Dr. Shoval
 
+> The Dr is wonderful, she is very kind, patient and caring she always
+  answer all our questions and explains everything clearly and
+  thoroughly. We are very happy the staff and nurse are very helpful,
+  highly reccomend for anyone who needs help.
+
+> Thank You Dr. Shoval for your warm spirit and professionalism.
+
+> Great Doctor, very nice, caring and she communicates well. We are happy to have her.
+
+> I think everything is very clear, Excellent all around!
+
+> It was a great experience very informative and warm
+
+> Keep up the great work, y'all rock
+
+> Very helpful and professional
+
 > he reports pt had a very good response to botox, arms and legs are
   more flexible, he is moving arms and legs. Dad also expresses
   sincere gratitude to Dr Shoval, whom he considers as another father
